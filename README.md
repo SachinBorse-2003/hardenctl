@@ -6,7 +6,7 @@ transactional rollback.
 > Declare what a host should expose. Prove what it actually exposes. Fix the
 > gap, reversibly.
 
-M.Tech Cyber Security industry project, Sachin Borse (25168007), KIIT.
+M.Tech Cyber Security industry project, Sachin Borse, KIIT.
 
 ---
 
